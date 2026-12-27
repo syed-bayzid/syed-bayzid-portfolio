@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* Recruiter-friendly palette: trustworthy navy + confident blue + calm teal accent */
+@theme {
+  --color-ink: #0f172a;      /* headings / main text (navy) */
+  --color-body: #475569;     /* paragraph text (slate) */
+  --color-brand: #2563eb;    /* primary blue */
+  --color-brand-dark: #1d4ed8;
+  --color-brand-soft: #eff6ff;
+  --color-accent: #0d9488;   /* teal accent */
+  --color-accent-soft: #f0fdfa;
+  --color-line: #e2e8f0;
+  --color-surface: #f8fafc;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white text-body antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display text-ink;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
